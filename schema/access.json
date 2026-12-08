@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "byteplus",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "accessKeyId",
+        "valueType": "text",
+        "labelKey": "plugin.byteplus-dns.access.accessKeyId.label",
+        "placeholderKey": "plugin.byteplus-dns.access.accessKeyId.placeholder",
+        "tooltipKey": "plugin.byteplus-dns.access.accessKeyId.tooltip",
+        "tooltipHtml": true,
+        "default": "",
+        "autoComplete": "new-password",
+        "required": true
+      },
+      {
+        "name": "secretAccessKey",
+        "valueType": "secret",
+        "labelKey": "plugin.byteplus-dns.access.secretAccessKey.label",
+        "placeholderKey": "plugin.byteplus-dns.access.secretAccessKey.placeholder",
+        "tooltipKey": "plugin.byteplus-dns.access.secretAccessKey.tooltip",
+        "tooltipHtml": true,
+        "default": "",
+        "secret": true,
+        "autoComplete": "new-password",
+        "required": true
+      },
+      {
+        "name": "projectName",
+        "valueType": "text",
+        "labelKey": "plugin.byteplus-dns.access.projectName.label",
+        "placeholderKey": "plugin.byteplus-dns.access.projectName.placeholder",
+        "tooltipKey": "plugin.byteplus-dns.access.projectName.tooltip",
+        "tooltipHtml": true,
+        "allowClear": true
+      }
+    ]
+  }
+}
