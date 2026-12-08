@@ -1,4 +1,14 @@
 {
   "plugin.byteplus-dns.name": "BytePlus - DNS Suite",
-  "plugin.byteplus-dns.description": "通过 BytePlus - DNS Suite 完成 ACME DNS-01 验证。"
+  "plugin.byteplus-dns.description": "通过 BytePlus - DNS Suite 完成 ACME DNS-01 验证。",
+  "plugin.byteplus-dns.access.name": "BytePlus",
+  "plugin.byteplus-dns.access.accessKeyId.label": "BytePlus AccessKeyID",
+  "plugin.byteplus-dns.access.accessKeyId.placeholder": "请输入 BytePlus AccessKeyID",
+  "plugin.byteplus-dns.access.accessKeyId.tooltip": "这是什么？请参阅 <a href=\"https://docs.byteplus.com/zh-CN/docs/byteplus-platform/docs-managing-keys\" target=\"_blank\">https://docs.byteplus.com/zh-CN/docs/byteplus-platform/docs-managing-keys</a>",
+  "plugin.byteplus-dns.access.secretAccessKey.label": "BytePlus SecretAccessKey",
+  "plugin.byteplus-dns.access.secretAccessKey.placeholder": "请输入 BytePlus SecretAccessKey",
+  "plugin.byteplus-dns.access.secretAccessKey.tooltip": "这是什么？请参阅 <a href=\"https://docs.byteplus.com/zh-CN/docs/byteplus-platform/docs-managing-keys\" target=\"_blank\">https://docs.byteplus.com/zh-CN/docs/byteplus-platform/docs-managing-keys</a>",
+  "plugin.byteplus-dns.access.projectName.label": "BytePlus 项目名称（可选）",
+  "plugin.byteplus-dns.access.projectName.placeholder": "请输入 BytePlus 项目名称",
+  "plugin.byteplus-dns.access.projectName.tooltip": "这是什么？请参阅 <a href=\"https://docs.byteplus.com/zh-CN/docs/resourcemanagement/Project_Management\" target=\"_blank\">https://docs.byteplus.com/zh-CN/docs/resourcemanagement/Project_Management</a>"
 }

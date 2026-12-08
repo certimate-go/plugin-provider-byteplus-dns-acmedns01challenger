@@ -1,4 +1,14 @@
 {
   "plugin.byteplus-dns.name": "BytePlus - DNS Suite",
-  "plugin.byteplus-dns.description": "ACME DNS-01 via BytePlus - DNS Suite."
+  "plugin.byteplus-dns.description": "ACME DNS-01 via BytePlus - DNS Suite.",
+  "plugin.byteplus-dns.access.name": "BytePlus",
+  "plugin.byteplus-dns.access.accessKeyId.label": "BytePlus AccessKeyID",
+  "plugin.byteplus-dns.access.accessKeyId.placeholder": "Please enter BytePlus AccessKeyID",
+  "plugin.byteplus-dns.access.accessKeyId.tooltip": "For more information, see <a href=\"https://docs.byteplus.com/en/docs/byteplus-platform/docs-managing-keys\" target=\"_blank\">https://docs.byteplus.com/en/docs/byteplus-platform/docs-managing-keys</a>",
+  "plugin.byteplus-dns.access.secretAccessKey.label": "BytePlus SecretAccessKey",
+  "plugin.byteplus-dns.access.secretAccessKey.placeholder": "Please enter BytePlus SecretAccessKey",
+  "plugin.byteplus-dns.access.secretAccessKey.tooltip": "For more information, see <a href=\"https://docs.byteplus.com/en/docs/byteplus-platform/docs-managing-keys\" target=\"_blank\">https://docs.byteplus.com/en/docs/byteplus-platform/docs-managing-keys</a>",
+  "plugin.byteplus-dns.access.projectName.label": "BytePlus project ID",
+  "plugin.byteplus-dns.access.projectName.placeholder": "Please enter BytePlus project ID",
+  "plugin.byteplus-dns.access.projectName.tooltip": "For more information, see <a href=\"https://docs.byteplus.com/en/docs/resourcemanagement/Project_Management\" target=\"_blank\">https://docs.byteplus.com/en/docs/resourcemanagement/Project_Management</a>"
 }
